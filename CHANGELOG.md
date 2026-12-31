@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-31
+
 ### Added
 
 - Allow `remove` to return `false` for an invalid key with `ignoreInvalidKey: true`.

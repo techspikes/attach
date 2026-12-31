@@ -1,6 +1,6 @@
 {
   "name": "@techspikes/attach",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "A type-safe Node.js registry for switching dependencies between local development and production",
   "author": "knzbr <87257088+knzbr@users.noreply.github.com>",
   "license": "MIT",
